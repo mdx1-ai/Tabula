@@ -8,14 +8,6 @@
 - 大的功能改动建议先开 Issue 讨论设计思路，再动手实现。
 - 报告 bug 时请附上：PHP 版本、MySQL/MariaDB 版本、复现步骤与报错信息。
 
-## 开发环境
-
-```bash
-git clone https://github.com/<your-username>/tabula.git
-cd tabula
-php -S 127.0.0.1:8080 -t public
-```
-
 ## 兼容性约定
 
 - **目标 PHP 版本：7.0+**。请勿使用 PHP 7.1+ / 8.x 的语法，包括但不限于：
