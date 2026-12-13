@@ -36,14 +36,7 @@ Tabula 是一个类似 phpMyAdmin 的 Web 数据库管理工具。它使用单�
 
 ## 🚀 快速开始
 
-### 1. 获取代码
-
-```bash
-git clone https://github.com/<your-username>/tabula.git
-cd tabula
-```
-
-### 2. 配置
+### 1. 配置
 
 编辑根目录的 `config.php`，按需调整默认主机、端口、字符集与安全项：
 
@@ -60,7 +53,7 @@ return [
 
 MySQL 的账号密码**不需要**写进配置——登录时由登录表单提交，并保存在服务端会话中。
 
-### 3. 运行
+### 1. 运行
 
 **开发 / 本地预览（PHP 内置服务器）：**
 
